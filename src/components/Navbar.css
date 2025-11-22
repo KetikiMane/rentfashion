@@ -1,0 +1,32 @@
+.navbar {
+    display: flex;
+  justify-content: space-between; 
+   align-items: center;
+  background: #f8dbe3;
+  padding: 15px 50px;
+  margin: 0;
+ 
+
+}
+
+.logo img {
+  width: 100px;
+  height: auto;
+  border-radius: 20px;
+}
+
+
+.navtab {
+display: flex;
+justify-content: center; 
+gap: 30px;
+text-decoration:none ;
+color: #030202;
+list-style-type: none;
+}
+
+.navtab a:hover {
+  color: #e06287;
+}
+
+ 
